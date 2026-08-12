@@ -1,0 +1,10 @@
+{
+  "id": "minecraft-server",
+  "name": "Minecraft Server",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Runs a real Minecraft 1.8.9 server inside Obsidian and writes its status into a note.",
+  "author": "Hostd",
+  "authorUrl": "https://hostdservers.com",
+  "isDesktopOnly": true
+}
